@@ -98,6 +98,7 @@ const RegisterForm = ({ onSubmit }: RegisterFormProps) => {
           <Form.Control
             type="text"
             name="fullName"
+            autoComplete='name'
             placeholder="Juan Pérez"
             value={formData.fullName}
             onChange={handleChange}
@@ -114,6 +115,7 @@ const RegisterForm = ({ onSubmit }: RegisterFormProps) => {
           <Form.Control
             type="email"
             name="email"
+            autoComplete='email'
             placeholder="ejemplo@correo.com"
             value={formData.email}
             onChange={handleChange}
@@ -130,6 +132,7 @@ const RegisterForm = ({ onSubmit }: RegisterFormProps) => {
           <Form.Control
             type="password"
             name="password"
+            autoComplete='new-password'
             placeholder="Mínimo 8 caracteres, 1 mayúscula y 1 número"
             value={formData.password}
             onChange={handleChange}
@@ -146,6 +149,7 @@ const RegisterForm = ({ onSubmit }: RegisterFormProps) => {
           <Form.Control
             type="password"
             name="confirmPassword"
+            autoComplete='new-password'
             placeholder="Repite tu contraseña"
             value={formData.confirmPassword}
             onChange={handleChange}

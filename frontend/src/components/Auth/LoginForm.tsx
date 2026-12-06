@@ -90,8 +90,9 @@ const LoginForm = ({ onSubmit }: LoginFormProps) => {
           <Form.Label>Correo Electrónico</Form.Label>
           <Form.Control
             type="email"
-            placeholder="ejemplo@correo.com"
             name="email"
+            autoComplete='email'
+            placeholder="ejemplo@correo.com"
             value={formData.email}
             onChange={handleChange}
             isInvalid={!!errors.email}
@@ -106,8 +107,9 @@ const LoginForm = ({ onSubmit }: LoginFormProps) => {
           <Form.Label>Contraseña</Form.Label>
           <Form.Control
             type="password"
-            placeholder="Ingresa tu contraseña"
             name="password"
+            autoComplete='current-password'
+            placeholder="Ingresa tu contraseña"
             value={formData.password}
             onChange={handleChange}
             isInvalid={!!errors.password}
